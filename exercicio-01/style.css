@@ -1,0 +1,61 @@
+
+body {
+    background-color: #feeece;
+}
+
+.topo {
+    display: flex;
+    justify-content: center;
+    margin-top: 5dvh;
+    color: #5f3301;
+}
+
+.centro {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    margin:  0 auto;
+
+    padding: 20px;
+    
+}
+
+.sobre {
+    max-width: 20dvw;
+    background-color: #e6c177;
+    border: 5px solid;
+    border-color: brown;
+    border-radius: 10px;
+
+}
+
+.lista {
+    max-width: 20dvw;
+    background-color: #e6c177;
+    padding: 10px;
+    border: 5px solid;
+    border-color: brown;
+    border-radius: 10px;
+}
+
+.fundo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.fundo img{
+
+    height: 300px;
+    width: 300px;
+    object-fit: fill;
+    
+    border: 1px solid;
+    border-color: black;
+    border-radius: 10px;
+}
+
